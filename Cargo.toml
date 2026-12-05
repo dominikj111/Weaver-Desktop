@@ -1,5 +1,6 @@
 [package]
 name = "weaver_desktop"
+license = "BSD-3-Clause"
 version = "0.1.0"
 edition = "2024"
 
