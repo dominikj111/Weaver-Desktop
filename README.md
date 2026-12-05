@@ -58,4 +58,4 @@ Built from a concrete need: a trusted, offline-first control interface for distr
 
 ## License
 
-MIT — see [LICENSE](LICENSE)
+BSD-3-Clause — see [LICENSE](LICENSE)
